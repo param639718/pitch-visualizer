@@ -8,7 +8,7 @@ from PIL import Image
 app = Flask(__name__)
 
 nltk.download('punkt')
-HF_API_KEY = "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"
+HF_API_KEY = "YOUR_HF_API_KEY_HERE" # <--- Isse khali karke "" kar dein
 
 def enhance_prompt(sentence):
     API_URL = "https://router.huggingface.co/hf-inference/models/mistralai/Mistral-7B-Instruct-v0.1"
